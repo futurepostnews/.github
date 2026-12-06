@@ -1,3 +1,5 @@
+![Future Post News banner](../banner-1500x500.png)
+
 # Future Post News
 
 Future Post News (futurepost.in) — Hindi digital news platform. Breaking news and ground reporting in Hindi: Bharat, politics, UP, world, education & jobs, business, tech, sports.
